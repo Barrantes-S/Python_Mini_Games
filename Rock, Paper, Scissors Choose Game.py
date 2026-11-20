@@ -71,5 +71,7 @@ elif computer_score < player_score :
 else :
     print(f"""
     --- It's a Tie! ---
+    
     Computer Score: {computer_score}
+    
     Your Score: {player_score}""")
